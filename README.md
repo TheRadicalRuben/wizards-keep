@@ -1,8 +1,9 @@
 # Wizards' Keep
 
-Website and privacy policy for the Android game Wizards' Keep by WC Game Studios.
+Website, privacy policy and ads file for the Android game Wizards' Keep by WC Game Studios.
 
 - Game page: https://theradicalruben.github.io/wizards-keep/
 - Privacy policy: https://theradicalruben.github.io/wizards-keep/privacy.html
+- Ads file: app-ads.txt (a copy for reference)
 
-The ads file for all WC Game Studios games is https://theradicalruben.github.io/app-ads.txt. It has to stay in the main site repository, because AdMob only looks for it at the root of the website.
+AdMob reads the ads file from https://theradicalruben.github.io/app-ads.txt, at the top of the website. Keep that one in place. If it ever changes, update this copy too.
